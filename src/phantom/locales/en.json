@@ -1,0 +1,9 @@
+{
+  "app_title": "PHANTOM ALGO — Gold Research Platform",
+  "mode": "Mode: read-only",
+  "execution": "Order execution: disabled",
+  "publishing": "Publishing: approval required",
+  "unavailable": "DATA UNAVAILABLE",
+  "no_feed": "No live market feeds are connected yet.",
+  "language": "Language"
+}
