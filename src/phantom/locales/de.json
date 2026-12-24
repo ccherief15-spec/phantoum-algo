@@ -1,0 +1,9 @@
+{
+  "app_title": "PHANTOM ALGO — Gold-Analyseplattform",
+  "mode": "Modus: nur Lesen",
+  "execution": "Orderausführung: deaktiviert",
+  "publishing": "Veröffentlichung: Genehmigung erforderlich",
+  "unavailable": "DATEN NICHT VERFÜGBAR",
+  "no_feed": "Es sind noch keine Live-Marktdatenquellen verbunden.",
+  "language": "Sprache"
+}
