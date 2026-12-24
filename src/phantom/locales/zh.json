@@ -1,0 +1,9 @@
+{
+  "app_title": "PHANTOM ALGO — 黄金研究平台",
+  "mode": "模式：只读",
+  "execution": "订单执行：已禁用",
+  "publishing": "发布：需要人工批准",
+  "unavailable": "数据不可用",
+  "no_feed": "尚未连接实时市场数据源。",
+  "language": "语言"
+}
