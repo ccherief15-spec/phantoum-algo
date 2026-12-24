@@ -1,0 +1,9 @@
+{
+  "app_title": "PHANTOM ALGO — ゴールド分析プラットフォーム",
+  "mode": "モード：読み取り専用",
+  "execution": "注文執行：無効",
+  "publishing": "公開：承認が必要",
+  "unavailable": "データを利用できません",
+  "no_feed": "ライブ市場データソースはまだ接続されていません。",
+  "language": "言語"
+}
