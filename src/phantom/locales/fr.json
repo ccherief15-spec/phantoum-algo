@@ -1,0 +1,9 @@
+{
+  "app_title": "PHANTOM ALGO — Plateforme d’analyse de l’or",
+  "mode": "Mode : lecture seule",
+  "execution": "Exécution d’ordres : désactivée",
+  "publishing": "Publication : approbation requise",
+  "unavailable": "DONNÉES INDISPONIBLES",
+  "no_feed": "Aucun flux de marché en direct n’est encore connecté.",
+  "language": "Langue"
+}
