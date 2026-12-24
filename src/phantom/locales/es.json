@@ -1,0 +1,9 @@
+{
+  "app_title": "PHANTOM ALGO — Plataforma de análisis del oro",
+  "mode": "Modo: solo lectura",
+  "execution": "Ejecución de órdenes: desactivada",
+  "publishing": "Publicación: requiere aprobación",
+  "unavailable": "DATOS NO DISPONIBLES",
+  "no_feed": "Aún no hay fuentes de mercado en directo conectadas.",
+  "language": "Idioma"
+}
