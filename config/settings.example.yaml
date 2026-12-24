@@ -1,0 +1,25 @@
+project:
+  name: "PHANTOM ALGO"
+  language: "ar"
+  mode: "educational_read_only"
+
+market:
+  instruments:
+    - "XAUUSD"
+    - "GC"
+  note: "Gold only. Keep spot and futures feeds separate."
+
+data:
+  require_source: true
+  require_timestamp: true
+  unavailable_label: "DATA UNAVAILABLE"
+
+publishing:
+  target_channel: "@PHANTOM1047"
+  enabled: false
+  require_human_approval: true
+
+safety:
+  order_execution: false
+  broker_connections: false
+  store_secrets_in_repository: false
